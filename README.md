@@ -433,6 +433,7 @@
 | [1402-reducing-dishes](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1402-reducing-dishes) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2231-largest-number-after-digit-swaps-by-parity](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/4065-rearrange-array-by-removing-distinct-values) |
@@ -445,6 +446,7 @@
 | [0703-kth-largest-element-in-a-stream](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1046-last-stone-weight](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1046-last-stone-weight) |
 | [1882-process-tasks-using-servers](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1882-process-tasks-using-servers) |
+| [2231-largest-number-after-digit-swaps-by-parity](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Quickselect
 |  |
