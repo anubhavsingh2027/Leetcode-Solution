@@ -203,6 +203,7 @@
 | [1386-cinema-seat-allocation](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1386-cinema-seat-allocation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [3954-sum-of-compatible-numbers-in-range-i](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Math
 |  |
 | ------- |
@@ -380,6 +381,7 @@
 | [3693-climbing-stairs-ii](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3693-climbing-stairs-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3954-sum-of-compatible-numbers-in-range-i](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Backtracking
 |  |
 | ------- |
@@ -493,6 +495,7 @@
 | [3483-unique-3-digit-even-numbers](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3483-unique-3-digit-even-numbers) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
+| [3954-sum-of-compatible-numbers-in-range-i](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Queue
 |  |
 | ------- |
