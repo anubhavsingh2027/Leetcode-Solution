@@ -146,6 +146,7 @@
 | [3242-design-neighbor-sum-service](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3242-design-neighbor-sum-service) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3483-unique-3-digit-even-numbers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/4065-rearrange-array-by-removing-distinct-values) |
@@ -194,6 +195,7 @@
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3498-reverse-degree-of-a-string](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3498-reverse-degree-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -259,6 +261,7 @@
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Minimax
@@ -275,6 +278,7 @@
 | [1748-sum-of-unique-elements](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1748-sum-of-unique-elements) |
 | [2029-stone-game-ix](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2029-stone-game-ix) |
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Game Theory
@@ -468,6 +472,7 @@
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Heap (Priority Queue)
 |  |
