@@ -190,6 +190,7 @@
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2301-match-substring-after-replacement) |
+| [2315-count-asterisks](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2315-count-asterisks) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
