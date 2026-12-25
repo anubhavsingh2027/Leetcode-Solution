@@ -215,6 +215,7 @@
 | ------- |
 | [0078-subsets](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0078-subsets) |
 | [0187-repeated-dna-sequences](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0187-repeated-dna-sequences) |
+| [0672-bulb-switcher-ii](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0672-bulb-switcher-ii) |
 | [0832-flipping-an-image](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0832-flipping-an-image) |
 | [1386-cinema-seat-allocation](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1386-cinema-seat-allocation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
@@ -228,6 +229,7 @@
 | [0171-excel-sheet-column-number](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0171-excel-sheet-column-number) |
 | [0319-bulb-switcher](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -324,6 +326,7 @@
 | [0617-merge-two-binary-trees](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0672-bulb-switcher-ii) |
 | [1267-count-servers-that-communicate](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1267-count-servers-that-communicate) |
 | [2097-valid-arrangement-of-pairs](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2097-valid-arrangement-of-pairs) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -340,6 +343,7 @@
 | [0617-merge-two-binary-trees](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1096-brace-expansion-ii) |
 | [1267-count-servers-that-communicate](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1267-count-servers-that-communicate) |
 ## Binary Tree
