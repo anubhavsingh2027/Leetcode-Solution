@@ -25,6 +25,7 @@
 | [0835-image-overlap](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0835-image-overlap) |
 | [1035-uncrossed-lines](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1035-uncrossed-lines) |
 | [1046-last-stone-weight](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1046-last-stone-weight) |
+| [1051-height-checker](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1051-height-checker) |
 | [1267-count-servers-that-communicate](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1267-count-servers-that-communicate) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1386-cinema-seat-allocation](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1386-cinema-seat-allocation) |
@@ -475,6 +476,7 @@
 | [0295-find-median-from-data-stream](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0295-find-median-from-data-stream) |
 | [0451-sort-characters-by-frequency](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0451-sort-characters-by-frequency) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1051-height-checker](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1051-height-checker) |
 | [1096-brace-expansion-ii](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1096-brace-expansion-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1402-reducing-dishes](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1402-reducing-dishes) |
@@ -640,6 +642,7 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0075-sort-colors) |
+| [1051-height-checker](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1051-height-checker) |
 ## Longest Common Subsequence
 |  |
 | ------- |
@@ -694,4 +697,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0319-bulb-switcher) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
