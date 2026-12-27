@@ -52,6 +52,7 @@
 | [2301-match-substring-after-replacement](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2301-match-substring-after-replacement) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
@@ -93,6 +94,7 @@
 | [0832-flipping-an-image](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0832-flipping-an-image) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2295-replace-elements-in-an-array) |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3242-design-neighbor-sum-service](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3242-design-neighbor-sum-service) |
 | [3360-stone-removal-game](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3360-stone-removal-game) |
@@ -147,6 +149,7 @@
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii) |
 | [2295-replace-elements-in-an-array](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2301-match-substring-after-replacement) |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3242-design-neighbor-sum-service](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3242-design-neighbor-sum-service) |
@@ -199,6 +202,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2301-match-substring-after-replacement) |
 | [2315-count-asterisks](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2315-count-asterisks) |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
