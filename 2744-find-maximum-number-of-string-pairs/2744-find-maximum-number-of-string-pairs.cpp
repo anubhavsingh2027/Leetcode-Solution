@@ -5,7 +5,7 @@ public:
         unordered_set<string>st;
             for(int i=0;i<words.size();i++){
                 string s=words[i];
-                reverse(s.begin(),s.end());
+                swap(s[0],s[1]);
                 if(st.find(words[i])!=st.end()){
                     count++;
                 }
