@@ -96,6 +96,7 @@
 | [3360-stone-removal-game](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3894-traffic-signal-color) |
 | [4020-elevator-requests-i](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/4020-elevator-requests-i) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Database
@@ -204,6 +205,7 @@
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -251,6 +253,7 @@
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
