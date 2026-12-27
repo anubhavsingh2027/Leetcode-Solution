@@ -4,7 +4,7 @@ public:
         int count =0;
         unordered_set<string>st;
             for(int i=0;i<words.size();i++){
-                if(st.find(words[i])!=st.end()){
+                if(st.count(words[i])){
                     count++;
                 }
                 else{
