@@ -4,13 +4,11 @@ public:
         int count =0;
         unordered_set<string>st;
             for(int i=0;i<words.size();i++){
-                string s=words[i];
-                swap(s[0],s[1]);
                 if(st.find(words[i])!=st.end()){
                     count++;
                 }
                 else{
-                    st.insert(s);
+                    st.insert(string{words[i][1],words[i][0]});
                 }
             }
             return count;
