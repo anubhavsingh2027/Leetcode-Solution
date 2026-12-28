@@ -1,11 +1,17 @@
+
 class Solution {
 public:
-   int minOperations(vector<int>& nums) {
-    int res = 0, last = 0;
-    for (auto n : nums) {
-        res += max(0, last - n + 1);
-        last = max(n, last + 1);
+    int minOperations(vector<int>& nums) {
+        int operations = 0;
+
+        for (int i = 1; i < nums.size(); i++) {
+            if (nums[i] <= nums[i - 1]) {
+                int required = nums[i - 1] + 1;
+                operations += required - nums[i];
+                nums[i] = required;
+            }
+        }
+
+        return operations;
     }
-    return res;
-}
 };
