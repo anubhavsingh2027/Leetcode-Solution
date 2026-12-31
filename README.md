@@ -683,6 +683,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2097-valid-arrangement-of-pairs) |
 ## Eulerian Circuit
 |  |
