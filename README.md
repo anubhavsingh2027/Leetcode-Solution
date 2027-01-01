@@ -625,6 +625,7 @@
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0278-first-bad-version](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0278-first-bad-version) |
 | [0540-single-element-in-a-sorted-array](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0540-single-element-in-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -718,4 +719,8 @@
 | ------- |
 | [0561-array-partition](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0561-array-partition) |
 | [1051-height-checker](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1051-height-checker) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
