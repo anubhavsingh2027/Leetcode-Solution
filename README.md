@@ -102,6 +102,7 @@
 | [3242-design-neighbor-sum-service](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3242-design-neighbor-sum-service) |
 | [3360-stone-removal-game](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3498-reverse-degree-of-a-string) |
+| [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3894-traffic-signal-color) |
 | [4020-elevator-requests-i](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/4020-elevator-requests-i) |
@@ -216,6 +217,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
+| [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3894-traffic-signal-color) |
@@ -400,6 +402,7 @@
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
+| [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anubhavsingh2027/Leetcode-Solution/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
